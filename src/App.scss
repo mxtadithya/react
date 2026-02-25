@@ -1,0 +1,76 @@
+@import "tailwindcss";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  // background-color: antiquewhite ;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  // background: linear-gradient(to right, #74c69d, #2a9d8f);
+  padding-left: 50%;
+}
+
+.login-box {
+  background: #362828;
+  padding: 40px;
+  width: 400px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.login-box h2 {
+  margin-bottom: 30px;
+  color: #6e8180;
+}
+
+.login-box input[type="email"],
+.login-box input[type="password"],
+.login-box input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #867171;
+  outline: none;
+}
+
+.show-password {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.show-password input {
+  margin-right: 8px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #1b6f6a;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+button:hover {
+  background: #145a57;
+}
+
+.links {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.links span {
+  color: #1b6f6a;
+  cursor: pointer;
+}
