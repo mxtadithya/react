@@ -158,24 +158,42 @@
 // }
 // export default App
 
-import React, { useState } from "react";
-import Themecontext from "./contexts/ThemeContext";
-import Home from "./Home";
-import NotAccessContext from "./NotAccessContext"; 
-const App =()=>{
-    const[theme,setTheme]= useState('light')
-    console.log(theme);
-    return(
-        <div 
-        style={{
-          background:theme==='light'?'#000':'#fff',
-          color:theme==='light'?'#000':'#fff'
-        }}
-          className='w-full h-full flex items-center justify-center'>
-            <Themecontext.Provider value={{theme,setTheme}}>
-                <Home/>
-                <NotAccessContext/>
-            </Themecontext.Provider>
+// import React, { useState } from "react";
+// import Themecontext from "./contexts/ThemeContext";
+// import Home from "./Home";
+// import NotAccessContext from "./NotAccessContext"; 
+// const App =()=>{
+//     const[theme,setTheme]= useState('light')
+//     console.log(theme);
+//     return(
+//         <div 
+//         style={{
+//           background:theme==='light'?'#000':'#fff',
+//           color:theme==='light'?'#000':'#fff'
+//         }}
+//           className='w-full h-full flex items-center justify-center'>
+//             <Themecontext.Provider value={{theme,setTheme}}>
+//                 <Home/>
+//                 <NotAccessContext/>
+//             </Themecontext.Provider>
+//         </div>
+//     )
+// }
+// export default App
+////////////////////////////////////////////
+import { useContext } from 'react'
+import Home from './Home'
+import ThemeContext from './contexts/ThemeContext'
+const App = () => {
+    const { theme } = useContext(ThemeContext);
+    return (
+        <div
+            style={{
+                background: theme === "light" ? "#fff" : "#000",
+                color: theme === "light" ? "#000" : "#fff"
+            }}
+            className='w-screen h-screen  flex items-center justify-center'>
+            <Home />
         </div>
     )
 }

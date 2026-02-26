@@ -13,16 +13,16 @@
 // export default Child
 
 ///////////////////////////////
-// import React from "react";
+import React from "react";
 
-//  const Child = React.memo(({handlechange}) => {
-//     console.log("Child rendered")
-//     //handlechange
-//     return (
-//         <div>{name}</div>
-//     )
-// })
+ const Child = React.memo(({handlechange}) => {
+    console.log("Child rendered")
+    //handlechange
+    return (
+        <div>{name}</div>
+    )
+})
 
-// export default Child
+export default Child
 //////////////////////////////////////
 
